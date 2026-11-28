@@ -1,4 +1,4 @@
-# US Superstore Sales Analysis
+# US Superstore Sales Analysis 2023-2026
 
 ## Overview
 An end-to-end exploratory and business performance analysis of the **US Superstore** dataset to uncover trends across sales, profit, discount impact, shipping modes, product categories, and regional performance.
