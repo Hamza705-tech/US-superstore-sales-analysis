@@ -9,7 +9,7 @@ An end-to-end exploratory and business performance analysis of the **US Supersto
 - **Microsoft Word:** Written business report summarizing methodology, key findings, and actionable recommendations.
 
 ## Repository Structure
-- `data/` or root Excel files — Raw and/or cleaned Superstore dataset (`.xlsx` / `.csv`).
+- `.xlsx` - Excel file
 - `*.pbix` — Power BI report and data model.
 - `*.docx` — Detailed written analysis and executive summary report.
 - `assets/` *(recommended)* — Dashboard screenshots and chart visuals for quick viewing.
@@ -39,3 +39,6 @@ An end-to-end exploratory and business performance analysis of the **US Supersto
 ## Dashboard Preview
 
 ### Executive Overview
+## Power BI Dashboard
+
+![US superstore sales analysis](assets/dashboard.png)
