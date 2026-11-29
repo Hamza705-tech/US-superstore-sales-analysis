@@ -9,9 +9,9 @@ An end-to-end exploratory and business performance analysis of the **US Supersto
 - **Microsoft Word:** Written business report summarizing methodology, key findings, and actionable recommendations.
 
 ## Repository Structure
-- `.xlsx` - Excel file
-- `*.pbix` — Power BI report and data model.
-- `*.docx` — Detailed written analysis and executive summary report.
+- `Excel workbook/` - Excel file (.xlsx)
+- `Power BI dashboard/` — Power BI report and data model (.pbix).
+- `word report/ ` — Detailed written analysis and executive summary report (.docx).
 - `assets/` — Dashboard screenshots and chart visuals for quick viewing.
 
 ## Key Business Questions Addressed
