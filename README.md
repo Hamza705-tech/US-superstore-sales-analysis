@@ -12,7 +12,7 @@ An end-to-end exploratory and business performance analysis of the **US Supersto
 - `.xlsx` - Excel file
 - `*.pbix` — Power BI report and data model.
 - `*.docx` — Detailed written analysis and executive summary report.
-- `assets/` *(recommended)* — Dashboard screenshots and chart visuals for quick viewing.
+- `assets/` — Dashboard screenshots and chart visuals for quick viewing.
 
 ## Key Business Questions Addressed
 1. **Revenue & Profitability:** Which product categories and sub-categories generate the highest sales versus net profit?
